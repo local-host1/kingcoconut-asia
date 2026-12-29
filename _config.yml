@@ -1,0 +1,14 @@
+title: King Coconut Asia
+description: Fresh, natural king coconuts from Asia.
+url: "https://local-host1.github.io"
+baseurl: "/kingcoconut-asia"
+logo: "/images/social-preview.png"
+
+plugins:
+  - jekyll-seo-tag
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/social-preview.png
