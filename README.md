@@ -1,10 +1,16 @@
-# King Coconuts | Sri Lanka
+---
+title: King Coconut Asia
+description: Fresh, natural king coconuts from Asia.
+image: https://local-host1.github.io/kingcoconut-asia/images/social-preview.png
+---
 
-[![King Coconuts | Sri Lanka — Live Demo](images/social-preview.jpg)](https://local-host1.github.io/kingcoconut-asia/)
+# King Coconut Asia
+
+[![King Coconut Asia](images/social-preview.png)](https://local-host1.github.io/kingcoconut-asia/)
+
+Fresh, natural king coconuts from Asia.
 
 **Live Demo:** [https://local-host1.github.io/kingcoconut-asia/](https://local-host1.github.io/kingcoconut-asia/)
-
-Restored and mobile-responsive edition of the **King Coconut® (Tropic Fruits (Pvt) Ltd., Sri Lanka)** website.
 
 ## Pages
 - **Home:** [index.html](https://local-host1.github.io/kingcoconut-asia/index.html)
